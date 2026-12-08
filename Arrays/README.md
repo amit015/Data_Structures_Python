@@ -9,8 +9,8 @@ Python data structures and array algorithms
 - `Two Pointers/`: array and string practice problems using the two-pointer
   technique.
 
-Run an individual example with Python, for example:
+Run an individual example from the repository root with Python, for example:
 
 ```powershell
-python .\static_arrays.py
+python .\Arrays\static_arrays.py
 ```
